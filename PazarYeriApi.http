@@ -1,0 +1,6 @@
+@PazarYeriApi_HostAddress = http://localhost:5073
+
+GET {{PazarYeriApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
